@@ -57,6 +57,7 @@
     "lib/templates/github-markdown-dark.css",
     "lib/templates/github-markdown-light.css",
     "lib/templates/github-markdown-synthwave.css",
+    "lib/templates/github-markdown-solarized.css",
     "media/markserv-favicon-96x96.png",
     "media/markserv-logo-term.png"
   ],

@@ -3,12 +3,13 @@ $ markserv <file/dir>
 $ readme (serve closest README.md file)
 
 Options
-	--port, -p,  HTTP port [port] (8642)
+	--port, -p  HTTP port [port] (8642)
 	--hotreload, -l  Hot-reload via WebSocket (true), disable with --no-hotreload
-	--browser, -b  Launch browser (true)
-	--silent, -i  Silent (false)
+	--browser, -b  Launch browser (true), disable with --no-browser
 	--address, -a  Serve on ip/address [address] (localhost)
+	--silent, -s  Silent (false)
 	--verbose, -v  Verbose output (false)
-	--light  Use light theme (default: dark)
-	--synthwave  Use synthwave/retro-neon theme (default: dark)
+	--theme  Theme [dark|light|synthwave|solarized] (dark)
+	--light  Use light theme (same as --theme light)
+	--synthwave  Use synthwave/retro-neon theme (same as --theme synthwave)
 	--templates  Enable {file:}, {markdown:}, {html:}, {less:} templating (false)
